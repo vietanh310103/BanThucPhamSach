@@ -15,11 +15,18 @@ Bootstrap: CSS/JS giao diện chuẩn, responsive
 JavaScript: xử lý tương tác client trong giỏ hàng và admin
 XAMPP (Apache + MySQL): môi trường chạy local khi triển khai trên máy tính
 
-## Hướng dẫn chạy
+# Hướng dẫn chạy
 
 1. Copy dự án vào `htdocs` của XAMPP.
-2. Khởi động Apache và MySQL.
-3. Tạo database và import file `banthucpham.sql`.
-4. Mở trình duyệt và truy cập `http://localhost/BanThucPham`.
+2. Trong thư mục banthucpham có một file sql tạo một table trong phpmyadmin đặt tên là banthucpham và import file sql đó vào
+3. Bật xampp lên và chạy apache và mysql và truy cập đường dẫn localhost/banthucpham
+4. Vào admin quản lý thì localhost/banthucpham/admin/ tài khoản: admin, mật khẩu: 123
+# Tài khoản demo
+Tài khoản admin: admin, mật khẩu: 123
+# hình ảnh giao diện hệ thống
+https://drive.google.com/drive/folders/1IQIPFmy_CAKlXSHvWmGYnlLOI4IxyFku?usp=drive_link
+# video demo
+https://drive.google.com/drive/folders/1LVG1hUvp0xTnO3YNHrzLFAebCGBrQhTf?usp=drive_link
+
 
 
