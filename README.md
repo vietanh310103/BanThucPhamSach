@@ -23,10 +23,3 @@ XAMPP (Apache + MySQL): môi trường chạy local khi triển khai trên máy 
 4. Mở trình duyệt và truy cập `http://localhost/BanThucPham`.
 
 
-## Đưa lên GitHub
-
-1. Khởi tạo git: `git init`
-2. Thêm file: `git add .`
-3. Commit: `git commit -m "Initial commit"`
-4. Thêm remote: `git remote add origin https://github.com/username/repo.git`
-5. Push: `git push -u origin main`
